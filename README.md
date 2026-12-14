@@ -6,7 +6,7 @@ An interactive Power BI dashboard that explores digital payment trends using Pho
 To analyse PhonePe transaction and user data and present the trends in a clear and interactive way.
 
 ## 🖼️ Dashboard Preview
-![Dashboard](dashboard.png)
+![Dashboard](phone pe.pbix)
 
 📄 [View full dashboard (PDF)](PhonePe_Dashboard.pdf)
 
